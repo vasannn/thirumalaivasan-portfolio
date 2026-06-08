@@ -8,7 +8,7 @@ Designed for Software Engineering, Full Stack, Backend, and Product Engineering 
 
 Add deployed link here:
 
-bash https://vasannn.github.io/thirumalaivasan-portfolio/
+bash https://thirumalaivasan-portfolio-8hbq2gnsg-vasans-projects-683b0dd1.vercel.app/
 
 ---
 
