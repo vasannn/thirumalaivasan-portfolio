@@ -8,7 +8,7 @@ Designed for Software Engineering, Full Stack, Backend, and Product Engineering 
 
 Add deployed link here:
 
-bash https://your-portfolio-link.vercel.app 
+bash https://vasannn.github.io/thirumalaivasan-portfolio/
 
 ---
 
@@ -74,7 +74,7 @@ bash src/ │── assets/ │   ├── about/ │   ├── hero video/ �
 
 Clone the repository:
 
-bash git clone https://github.com/vasannn/your-repo-name.git 
+bash git clone https://github.com/vasannn/thirumalaivasan-portfolio.git
 
 Move into project directory:
 
